@@ -13,7 +13,7 @@ importers:
         version: 10.0.1(eslint@10.16.0)
       '@trivago/prettier-plugin-sort-imports':
         specifier: ^6
-        version: 6.0.3(prettier@3.10.1)
+        version: 6.0.3(prettier@3.10.2)
       '@tsconfig/node22':
         specifier: ^22
         version: 22.0.7
@@ -28,7 +28,7 @@ importers:
         version: 10.1.9(eslint@10.16.0)
       globals:
         specifier: ^17
-        version: 17.14.0
+        version: 17.15.0
       husky:
         specifier: ^9
         version: 9.1.7
@@ -40,10 +40,10 @@ importers:
         version: 9.1.0
       prettier:
         specifier: ^3
-        version: 3.10.1
+        version: 3.10.2
       prettier-plugin-packagejson:
         specifier: ^3
-        version: 3.1.0(prettier@3.10.1)
+        version: 3.1.0(prettier@3.10.2)
       tsx:
         specifier: ^4
         version: 4.23.15
@@ -592,8 +592,8 @@ packages:
     resolution: {integrity: sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A==}
     engines: {node: '>=10.13.0'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   hashery@1.5.1:
@@ -752,8 +752,8 @@ packages:
       prettier:
         optional: true
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -1077,7 +1077,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@trivago/prettier-plugin-sort-imports@6.0.3(prettier@3.10.1)':
+  '@trivago/prettier-plugin-sort-imports@6.0.3(prettier@3.10.2)':
     dependencies:
       '@babel/generator': 7.29.15
       '@babel/parser': 7.29.15
@@ -1087,7 +1087,7 @@ snapshots:
       lodash-es: 4.18.1
       minimatch: 11.0.9
       parse-imports-exports: 0.2.4
-      prettier: 3.10.1
+      prettier: 3.10.2
     transitivePeerDependencies:
       - supports-color
 
@@ -1378,7 +1378,7 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   hashery@1.5.1:
     dependencies:
@@ -1499,13 +1499,13 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-packagejson@3.1.0(prettier@3.10.1):
+  prettier-plugin-packagejson@3.1.0(prettier@3.10.2):
     dependencies:
       sort-package-json: 4.1.0
     optionalDependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   punycode@2.3.1: {}
 
